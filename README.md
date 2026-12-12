@@ -2,6 +2,4 @@
 
 Hosted WebXR game for standalone VR headset browsers.
 
-The Pages workflow publishes the game from the `Heavy-Metal-VR-BETA-TESTING` repository's `main` branch, along with its Web App Manifest.
-
-To enable deployment, select **Settings > Pages > Build and deployment > Source: GitHub Actions**.
+GitHub Pages publishes this repository from its `main` branch. `index.html` is the hosted game; copy updated game files here when publishing changes.
