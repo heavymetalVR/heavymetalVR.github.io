@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Heavy Metal Arenas VR",
+  "short_name": "Heavy Metal VR",
+  "description": "A WebXR arena shooter with solo and 2-player co-op modes.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#090806",
+  "theme_color": "#090806",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
