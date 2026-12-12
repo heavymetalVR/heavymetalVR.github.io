@@ -23,12 +23,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build Pages site
         run: |
-          mkdir -p _site/.well-known
+          mkdir -p _site
           curl --fail --location --silent --show-error \
             https://raw.githubusercontent.com/heavymetalVR/Heavy-Metal-VR-BETA-TESTING/main/index.html \
             --output _site/index.html
           cp manifest.webmanifest icon.svg _site/
-          cp .well-known/assetlinks.json _site/.well-known/assetlinks.json
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
